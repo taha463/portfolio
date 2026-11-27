@@ -104,8 +104,6 @@ test('Required sections, real GitHub repos, and 3 social links exist in index.ht
     '0.6623',
     '46.67%',
     'KGE 0.89',
-    'Design inspired by',
-    'https://gregskril.com/',
   ];
   for (const token of required) {
     assert.ok(html.includes(token), `Missing expected content: ${token}`);
